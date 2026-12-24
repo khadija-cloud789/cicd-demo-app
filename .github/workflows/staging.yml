@@ -1,24 +1,18 @@
 name: Staging Deployment
-
 on:
   push:
-    branches: [ develop, staging ]
-  workflow_dispatch:
-
+    branches: [develop, 'feature/**']
 jobs:
-  deploy-staging:
+  staging:
     runs-on: ubuntu-latest
-    environment: staging
     steps:
-            - name: Checkout code
+      - name: Checkout code
         uses: actions/checkout@v4
-            - name: Setup Node.js
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-            - name: Run tests
+      - name: Run tests
         run: npm test
-            - name: Deploy to staging
-        run: |
-          echo "Deploying to staging environment..."
-          echo "Staging deployment completed"
+      - name: Deploy to staging
+        run: echo "Deploying branch ${{ github.ref_name }} to staging environment"

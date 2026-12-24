@@ -1,19 +1,11 @@
-name: Deployment Notifications
-
+name: Notify on Completion
 on:
   workflow_run:
     workflows: ["CI/CD Pipeline"]
-    types:
-            - completed
-
+    types: [completed]
 jobs:
   notify:
     runs-on: ubuntu-latest
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:
-            - name: Deployment Success Notification
-        run: |
-          echo "Deployment completed successfully!"
-          echo "Deployed at: $(date)"
-          echo "Application URL: https://${{ github.repository_owner }}.github.io/cicd-demo-app"
-          echo "All tests passed"
+      - name: Print result
+        run: echo "CI/CD Pipeline finished with conclusion ${{ github.event.workflow_run.conclusion }}"
