@@ -8,6 +8,6 @@
     "start": "npx serve src"
   },
   "keywords": ["cicd", "github-actions"],
-  "author": "",
+  "author": "Khadija Ghous",
   "license": "MIT"
 }
