@@ -1,7 +1,6 @@
 # CI/CD Demo App
 
 ![CI/CD Pipeline](https://github.com/khadija-cloud789/cicd-demo-app/actions/workflows/ci-cd.yml/badge.svg)
-![PR Validation](https://github.com/khadija-cloud789/cicd-demo-app/actions/workflows/pr-validation.yml/badge.svg)
 
 A simple web application demonstrating CI/CD with GitHub Actions.
 
