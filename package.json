@@ -1,0 +1,13 @@
+{
+  "name": "cicd-demo-app",
+  "version": "1.0.0",
+  "description": "CI/CD Demo Application",
+  "main": "src/script.js",
+  "scripts": {
+    "test": "node tests/test.js",
+    "start": "npx serve src"
+  },
+  "keywords": ["cicd", "github-actions"],
+  "author": "",
+  "license": "MIT"
+}
